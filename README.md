@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**Jalina2007/Jalina2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```java
+public class Profile {
 
-Here are some ideas to get you started:
+    String name = "Jalina Jayasinghe";
+    String role = "Software Engineering Student";
+    String location = "Sri Lanka";
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    String[] skills = {
+        "Java", "Web Development", "Python"
+    };
+
+    String[] interests = {
+        "Backend Development", "Low-level programming",
+        "Frontend Development", "DevOps"
+    };
+
+    void print() {
+        System.out.println(name + " | " + role);
+        System.out.println("Location: " + location);
+        System.out.print("Skills: ");
+        Arrays.stream(skills).forEach(skill -> System.out.print(skill + " "));
+        System.out.print("Interests")
+        Arrays.stream(skills).forEach(interest -> System.out.print(interest + " "));
+    }
+}
+```
